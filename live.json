@@ -1,0 +1,341 @@
+{
+ "agg": "2027-01-02T17:28:03+00:00",
+ "ok": true,
+ "trencia_p": [
+  {
+   "treno": "5179",
+   "dest": "MONTESANTO",
+   "ora": "18:24",
+   "rit": 2,
+   "info": ""
+  },
+  {
+   "treno": "5183",
+   "dest": "MONTESANTO",
+   "ora": "18:48",
+   "rit": 6,
+   "info": ""
+  },
+  {
+   "treno": "5187",
+   "dest": "MONTESANTO",
+   "ora": "19:12",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5191",
+   "dest": "MONTESANTO",
+   "ora": "19:36",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5195",
+   "dest": "MONTESANTO",
+   "ora": "20:00",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5199",
+   "dest": "MONTESANTO",
+   "ora": "20:24",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5203",
+   "dest": "MONTESANTO",
+   "ora": "20:48",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5207",
+   "dest": "MONTESANTO",
+   "ora": "21:12",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5211",
+   "dest": "MONTESANTO",
+   "ora": "21:36",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5215",
+   "dest": "MONTESANTO",
+   "ora": "22:00",
+   "rit": 0,
+   "info": ""
+  }
+ ],
+ "montesanto_a": [
+  {
+   "treno": "5179",
+   "dest": "LICOLA",
+   "ora": "18:39",
+   "rit": 2,
+   "info": ""
+  },
+  {
+   "treno": "5183",
+   "dest": "LICOLA",
+   "ora": "19:03",
+   "rit": 6,
+   "info": ""
+  },
+  {
+   "treno": "5187",
+   "dest": "LICOLA",
+   "ora": "19:27",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5191",
+   "dest": "LICOLA",
+   "ora": "19:51",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5195",
+   "dest": "LICOLA",
+   "ora": "20:15",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5199",
+   "dest": "LICOLA",
+   "ora": "20:39",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5203",
+   "dest": "LICOLA",
+   "ora": "21:03",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5207",
+   "dest": "LICOLA",
+   "ora": "21:27",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5211",
+   "dest": "LICOLA",
+   "ora": "21:51",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5215",
+   "dest": "LICOLA",
+   "ora": "22:15",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "52207",
+   "dest": "LICOLA",
+   "ora": "22:38",
+   "rit": 0,
+   "info": ""
+  }
+ ],
+ "montesanto_p": [
+  {
+   "treno": "5188",
+   "dest": "LICOLA",
+   "ora": "18:48",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5192",
+   "dest": "LICOLA",
+   "ora": "19:12",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5196",
+   "dest": "LICOLA",
+   "ora": "19:36",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5200",
+   "dest": "LICOLA",
+   "ora": "20:00",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5204",
+   "dest": "LICOLA",
+   "ora": "20:24",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5208",
+   "dest": "LICOLA",
+   "ora": "20:48",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5212",
+   "dest": "LICOLA",
+   "ora": "21:12",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "52136",
+   "dest": "QUARTO",
+   "ora": "21:36",
+   "rit": 0,
+   "info": ""
+  }
+ ],
+ "pianura_p": [
+  {
+   "treno": "5184",
+   "dest": "LICOLA",
+   "ora": "18:44",
+   "rit": 1,
+   "info": ""
+  },
+  {
+   "treno": "5183",
+   "dest": "MONTESANTO",
+   "ora": "18:46",
+   "rit": 6,
+   "info": ""
+  },
+  {
+   "treno": "5188",
+   "dest": "LICOLA",
+   "ora": "19:08",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5187",
+   "dest": "MONTESANTO",
+   "ora": "19:10",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5192",
+   "dest": "LICOLA",
+   "ora": "19:32",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5191",
+   "dest": "MONTESANTO",
+   "ora": "19:34",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5196",
+   "dest": "LICOLA",
+   "ora": "19:56",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5195",
+   "dest": "MONTESANTO",
+   "ora": "19:58",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5200",
+   "dest": "LICOLA",
+   "ora": "20:20",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5199",
+   "dest": "MONTESANTO",
+   "ora": "20:22",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5204",
+   "dest": "LICOLA",
+   "ora": "20:44",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5203",
+   "dest": "MONTESANTO",
+   "ora": "20:46",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5208",
+   "dest": "LICOLA",
+   "ora": "21:08",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5207",
+   "dest": "MONTESANTO",
+   "ora": "21:10",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5212",
+   "dest": "LICOLA",
+   "ora": "21:32",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5211",
+   "dest": "MONTESANTO",
+   "ora": "21:34",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "52136",
+   "dest": "QUARTO",
+   "ora": "21:56",
+   "rit": 0,
+   "info": ""
+  },
+  {
+   "treno": "5215",
+   "dest": "MONTESANTO",
+   "ora": "21:58",
+   "rit": 0,
+   "info": ""
+  }
+ ]
+}
